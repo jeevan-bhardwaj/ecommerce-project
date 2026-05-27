@@ -34,7 +34,7 @@ const ProductDetails = () => {
   if (!product) {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex justify-center items-center">
-        <p className="text-slate-500 text-lg">Product not found.</p>
+        <p className="text-slate-500 text-lg">Products are not found.</p>
       </div>
     );
   }
